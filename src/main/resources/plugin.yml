@@ -1,0 +1,13 @@
+name: Generator
+version: '${version}'
+main: com.github.whuttiphat.generator.GeneratorPlugin
+api-version: '1.21'
+commands:
+  generator:
+    description: Generator management commands.
+    permission: generator.admin
+    usage: /generator [give <player> [amount]|list|breakall]
+permissions:
+  generator.admin:
+    description: Allows administering generators.
+    default: op
